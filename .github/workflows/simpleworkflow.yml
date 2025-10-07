@@ -1,0 +1,20 @@
+name: workflow overview
+
+on: 
+  workflow_dispatch:
+  
+
+jobs:
+  a_simple_job:
+    name: my simple job name
+    runs-on: unbutu-latest
+    steps:
+      - name: name of my step
+        id: stepid
+        run: echo "this is the first step from the first job"
+      - name: step of another shell
+        id: shellstep
+        shell: python
+        run: print("this step is using the python shell")
+    
+  
